@@ -1,0 +1,13 @@
+Transfer Direction,Model,Sens (%),Spec (%),F1 (%),ROC-AUC,PR-AUC
+KFall -> FallAllD,Threshold (A_max>2.5g),94.13,90.08,39.61,96.21,41.07
+KFall -> FallAllD,Edge-MLP (18-32-16-1),83.22,97.72,67.17,97.95,67.72
+KFall -> FallAllD,"Edge-XGBoost (25t, d4)",88.15,97.03,64.76,98.57,80.95
+KFall -> FallAllD,"Edge-LightGBM (25t, 15L)",88.39,97.54,68.45,97.82,80.79
+KFall -> FallAllD,"XGBoost (Full, 200 trees)",82.69,98.05,69.53,98.69,79.18
+KFall -> FallAllD,"LightGBM (Full, 200 trees)",83.91,97.67,67.16,98.62,79.83
+FallAllD -> KFall,Threshold (A_max>2.5g),99.1,84.64,61.7,98.57,91.46
+FallAllD -> KFall,Edge-MLP (18-32-16-1),97.74,96.34,86.19,99.29,94.1
+FallAllD -> KFall,"Edge-XGBoost (25t, d4)",99.7,94.86,82.88,99.82,98.99
+FallAllD -> KFall,"Edge-LightGBM (25t, 15L)",99.1,95.14,83.38,99.77,98.43
+FallAllD -> KFall,"XGBoost (Full, 200 trees)",97.95,96.99,88.3,99.69,98.0
+FallAllD -> KFall,"LightGBM (Full, 200 trees)",97.31,96.73,87.17,99.66,97.9

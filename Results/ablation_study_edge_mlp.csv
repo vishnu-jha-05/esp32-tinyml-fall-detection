@@ -1,0 +1,6 @@
+Feature Set,Sens (%),Spec (%),Prec (%),F1 (%),ROC-AUC,PR-AUC,FP,FN
+Gyroscope-Only (5 feats),76.3,98.4,74.21,75.24,98.1,78.53,1079,964
+Accelerometer+Tilt Only (13 feats),93.73,99.6,93.41,93.57,99.78,97.78,269,255
+6-Axis Without Post-Stillness (15 feats),92.5,99.72,95.15,93.81,99.72,97.56,192,305
+6-Axis Without Tilt Angle (17 feats),92.06,99.48,91.41,91.73,99.54,96.23,352,323
+Full 6-Axis Fusion + Tilt + Stillness (18 feats),92.9,99.75,95.79,94.32,99.68,97.6,166,289

@@ -1,0 +1,7 @@
+Datasets/
+Processed_Data/unified_windows_50hz.npz
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

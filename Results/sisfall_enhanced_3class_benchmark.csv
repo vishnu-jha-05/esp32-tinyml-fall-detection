@@ -1,0 +1,5 @@
+Model,BKG Recall (%),ALERT Recall (%),FALL Recall (%),3-Class Macro F1,Binary FALL Sens (%),Binary Spec (%),Binary FALL F1 (%),Binary ROC-AUC
+Edge-MLP (18-32-16-3),96.01,56.69,95.43,67.31,95.43,98.82,81.25,99.74
+"Edge-XGBoost (25t, d4)",89.9,75.8,95.98,60.55,95.98,98.08,73.74,99.62
+"XGBoost (Full, 200 trees)",95.6,59.87,95.98,67.03,95.98,98.81,81.4,99.79
+"LightGBM (Full, 200 trees)",95.76,57.96,95.8,67.24,95.8,98.88,82.07,99.8
